@@ -1,4 +1,4 @@
-# Node API - Subscriber Management
+# Node API 
 
 A RESTful API for managing subscribers using Node.js, Express, and MongoDB.
 
